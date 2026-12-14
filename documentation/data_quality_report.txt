@@ -1,0 +1,7 @@
+HEALTHCARE CLAIMS DATA QUALITY REPORT
+Total records: 50000
+Missing allowed_amount: 8
+Invalid billed_amount: 100
+Missing member_id: 100
+Missing provider_id: 100
+Total issues: 308
