@@ -40,10 +40,40 @@ This independent portfolio project will use synthetic healthcare data. No real p
 
 ## Project Status
 
-In Progress - Project initialization and requirements planning.
+Completed - End-to-end healthcare claims analytics project using Python, SQL, and Power BI.
 
 ## Author
 
 Vardhan Gattu
 Health Informatics | Healthcare Data Analytics
 
+
+## Power BI Dashboard
+
+The interactive healthcare claims and payment analytics dashboard provides insights into 50,000 synthetic healthcare claims.
+
+### Key Performance Indicators
+
+- Total Claims: 50,000
+- Total Billed Amount: $376.10M
+- Total Allowed Amount: $231.72M
+- Total Paid Amount: $202.76M
+- Claim Denial Rate: 7.94%
+
+### Dashboard Features
+
+- Claims distribution by status
+- Monthly payment trends
+- Payment analysis by provider specialty
+- Claim denial reason analysis
+- Interactive state-level filtering
+
+### Dashboard Preview
+
+![Healthcare Claims Dashboard](powerbi/dashboard_preview.png)
+
+### Download Power BI Report
+
+[Download Power BI Dashboard](powerbi/Healthcare_Claims_Payment_Dashboard.pbix)
+
+The dataset used in this project is synthetic and does not contain real patient information.
